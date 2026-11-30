@@ -313,7 +313,7 @@ function renderNetwork() {
           y1: p.y,
           x2: q.x,
           y2: q.y,
-          "stroke-width": 1 + e.weight * 1.4,
+          "stroke-width": 3 + e.weight * 1.4,
         },
         svg(
           "title",
